@@ -1,0 +1,19 @@
+# Terraform local state
+*.tfstate
+*.tfstate.*
+
+# Terraform cache
+.terraform/
+
+# Crash logs
+crash.log
+
+# Terraform variables (secrets)
+*.tfvars
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

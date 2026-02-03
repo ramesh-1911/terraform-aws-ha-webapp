@@ -121,13 +121,19 @@ terraform-aws-ha-3tier-architecture
 
 ```bash
 terraform init
+```
 Validate Execution Plan
+```bash 
 terraform plan
+```
 Apply Infrastructure
+```bash 
 terraform apply
+```
 Type:
-
+```bash
 yes
+```
 
 📤 Terraform Outputs
 After deployment Terraform provides:

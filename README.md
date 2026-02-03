@@ -139,11 +139,8 @@ yes
 After deployment Terraform provides:
 
 ALB DNS URL
-
 Bastion Host Public IP
-
 RDS Endpoint
-
 These outputs are used for validation and access.
 
 📸 Deployment Evidence
@@ -161,25 +158,22 @@ Target Group Health Check
 RDS Database Available
 ![alt text](screenshots/07-rds-database.png.png)
 Live Application Access
-screenshots/08-alb-webpage.png.png
+![screenshots/08-alb-webpage.png.png]
+
+
 🧹 Cleanup (Important)
 
 Always destroy resources after testing to avoid AWS charges:
-
+```bash
 terraform destroy
-
+```
 🎯 Key Learning Outcomes
 
 Production Infrastructure Automation using Terraform
-
 AWS Networking & Security Architecture
-
 State Management with Remote Backend
-
 High Availability Design Patterns
-
 Auto Scaling & Load Balancing
-
 Secure Cloud Access Architecture
 
 📎 Author
